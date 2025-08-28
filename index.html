@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday My Love</title>
+    <meta
+      name="description"
+      content="A heartfelt birthday celebration filled with love, memories, and wishes for the most special person in my world."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-background"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="heart-icon">
+          <i data-lucide="heart"></i>
+        </div>
+        <h1 class="hero-title">Happy Birthday, Shaurya Pandey!</h1>
+        <p class="hero-subtitle">
+          Today we celebrate the most amazing person in my world
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="scrollToSection('memories')">
+            Explore your photos
+          </button>
+          <button class="btn btn-outline" onclick="scrollToSection('wishes')">
+            Read My Letter
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memory Gallery -->
+    <section id="memories" class="memories">
+      <div class="container">
+        <div class="section-header">
+          <h2>My Darling</h2>
+          <p>Every moment of yours is a treasure I hold close to my heart</p>
+        </div>
+
+        <div class="memory-grid">
+          <div class="memory-card hover-lift" onclick="toggleMemory(1)">
+            <div class="memory-image">
+              <img src="pa11.jpg" alt="Our First Date" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(2)">
+            <div class="memory-image">
+              <img src="pa12.jpg" alt="Weekend Adventures" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa8.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa1.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa7.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa2.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa13.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa17.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+
+          <div class="memory-card hover-lift" onclick="toggleMemory(3)">
+            <div class="memory-image">
+              <img src="pa9.jpg" alt="Cozy Nights In" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love Reasons -->
+    <section id="reasons" class="reasons">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why I Love You</h2>
+          <p>There are countless reasons, but here are just a few...</p>
+        </div>
+
+        <div class="reasons-grid">
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="heart"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You respect me and value my choices.</h3>
+              <!-- <p>
+                The way you care for everyone around you with such genuine love
+                and kindness
+              </p> -->
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="sun"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You make me laugh like no one else can.</h3>
+              <!-- <p>
+                How your smile lights up any room and makes even the darkest
+                days feel sunny
+              </p> -->
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You’re patient with me, even when I’m moody or difficult.</h3>
+              <!-- <p>
+                Your passion and determination to chase your dreams inspire me
+                every day
+              </p> -->
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="star"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You make my heart race like it’s the first time every time I see you.</h3>
+              <!-- <p>
+                The way you think, your creativity, and how you see beauty in
+                everything
+              </p> -->
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="clover"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You’re the first person I want to share my good news with.</h3>
+              
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="hand-heart"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You’re my safe place when the world feels overwhelming</h3>
+              
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="flower-2"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You celebrate my achievements, big or small.</h3>
+              
+            </div>
+          </div>
+
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="book-heart"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You’ve taught me that home isn’t a place, it’s a person—and for me, that person is you.</h3>
+              
+            </div>
+          </div>
+          <div class="reason-card hover-lift">
+            <div class="reason-icon">
+              <i data-lucide="cherry"></i>
+            </div>
+            <div class="reason-content">
+              <h3>You are the best thing that has ever happened to me.</h3>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Birthday Wishes -->
+    <section id="wishes" class="wishes">
+      <div class="container">
+        <div class="wishes-header">
+          <div class="celebration-icons">
+            <i data-lucide="cake" class="bounce-1"></i>
+            <i data-lucide="party-popper" class="bounce-2"></i>
+            <i data-lucide="gift" class="bounce-3"></i>
+          </div>
+          <h2>My Thoughts for You</h2>
+        </div>
+
+        <div class="wishes-card">
+          <div class="wishes-content">
+            Happy birthday to the reason I smile like an idiot at my phone!!💖
+            <br />
+            I can't express my love for you Shaurya. Its almost 5 months now and
+            my love for you is increasing day by day.💘
+            <br /><br />
+            I love your existence, not just your smile, not just your voice, I
+            love everything about you. You don't even realise what you mean to
+            me!!💞
+            <br /><br />
+            If you remember, On 28th May, while we were lying in bed you asked
+            me how much i love you, and i stayed quiet. I am giving you the
+            answer now, You are the most beautiful thing that has ever happened
+            to me and I thank Mahadev everyday for giving me someone like you.💌
+            <br /><br />
+            I know I can be a headache sometimes, and I have my insecurities,
+            but they all come from the fear of losing you.
+            <br /><br />
+            I don’t know what tomorrow holds, but if your hand’s in mine, I
+            already have everything. Even if we don't end up together, you will
+            always hold a special place in my heart.🤍✨
+            <br /><br /><br />
+
+            <h4>YOURS AND ONLY YOURS PRIYA ❤️</h4>
+          </div>
+        </div>
+
+        <div class="final-button">
+          <button class="btn btn-primary pulse" onclick="showLoveMessage()">
+            I Love You More Every Day
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love Message Modal -->
+    <div id="loveModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeLoveMessage()">&times;</span>
+        <div class="modal-body">
+          <h2>💕 A Special Message 💕</h2>
+          <p>
+            When i look at you, i can't understand how someone before me didn't
+            see What i see. <br /><br />
+            My greatest wish is that you are happy when you think of me, I am
+            when i think of you!!
+          </p>
+          <button class="btn btn-primary" onclick="closeLoveMessage()">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
